@@ -21,7 +21,7 @@ export default function ProfilePage() {
           Angel Mae C. Cabido
         </h1>
         <p className="text-pink-400 text-sm mb-6">
-          Welcome to your profile page
+          Welcome to my profile page
         </p>
 
         <div className="bg-pink-50 border border-pink-200 rounded-xl p-4 mb-6 text-left">
